@@ -137,16 +137,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
   justify-items: center;
   width: min(100%, 1180px);
   margin: 0 auto;
-  padding: clamp(4rem, 8vh, 7rem) 0;
+  padding: calc(clamp(4rem, 8vh, 7rem) + 1.5rem) 0 clamp(4rem, 8vh, 7rem);
   text-align: center;
 }
 
 .hero-flower {
+  display: none;
   position: absolute;
   z-index: -1;
   top: 50%;
   width: auto;
-  height: clamp(13rem, 28vw, 21rem);
+  height: clamp(10.5rem, 22vw, 16.5rem);
   object-fit: contain;
   opacity: 0.92;
   pointer-events: none;
@@ -232,6 +233,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
   place-items: center;
   overflow: hidden;
   border: 1px solid var(--soft-peach);
+  border-radius: 0.75rem;
   background: #fff;
   transition: box-shadow 320ms var(--ease), border-color 320ms var(--ease);
 }
@@ -437,9 +439,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
   .site-nav.is-open { display: flex; }
   .site-nav a { padding: 0.55rem 0; }
   .home-main { grid-template-rows: auto auto; }
-  .home-intro { min-height: 68svh; padding: 4rem 0; }
+  .home-intro { min-height: 68svh; padding: 5rem 0 4rem; }
   .home-intro h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
-  .hero-flower { top: 52%; width: auto; height: 9rem; opacity: 0.2; }
+  .hero-flower { top: 52%; width: auto; height: 7rem; opacity: 0.2; }
   .hero-flower-left { left: -2rem; }
   .hero-flower-right { right: -2rem; }
   .portfolio-label { font-size: 0.78rem; }

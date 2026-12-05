@@ -172,7 +172,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
 .home-intro h1 {
   max-width: 920px;
   margin: 0;
-  font-size: clamp(2.7rem, 5.5vw, 5.7rem);
+  font-size: clamp(2rem, 3vw, 2.6rem);
   font-weight: 700;
   letter-spacing: -0.065em;
   line-height: 0.95;
@@ -332,7 +332,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
   z-index: 1;
   max-width: 860px;
   margin: 0;
-  font-size: clamp(2.6rem, 5vw, 5rem);
+  font-size: clamp(2rem, 3vw, 2.6rem);
   font-weight: 700;
   letter-spacing: -0.05em;
   line-height: 1;
@@ -438,7 +438,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline
   .site-nav a { padding: 0.55rem 0; }
   .home-main { grid-template-rows: auto auto; }
   .home-intro { min-height: 68svh; padding: 4rem 0; }
-  .home-intro h1 { font-size: clamp(2.65rem, 13vw, 4.5rem); }
+  .home-intro h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
   .hero-flower { top: 52%; width: auto; height: 9rem; opacity: 0.2; }
   .hero-flower-left { left: -2rem; }
   .hero-flower-right { right: -2rem; }
